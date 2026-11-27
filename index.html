@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>BLADE — барбершоп | Мужские стрижки и бритьё</title>
+  <meta name="description" content="BLADE — барбершоп премиум-класса. Мужские стрижки, бритьё опасной бритвой, уход за бородой. Онлайн-запись.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@500;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="header" id="header">
+    <div class="container header__inner">
+      <a href="#" class="logo">BLADE<span>.</span></a>
+      <nav class="nav" id="nav">
+        <a href="#services">Услуги</a>
+        <a href="#masters">Мастера</a>
+        <a href="#gallery">Работы</a>
+        <a href="#reviews">Отзывы</a>
+        <a href="#contacts">Контакты</a>
+      </nav>
+      <a href="#booking" class="btn btn--small">Записаться</a>
+      <button class="burger" id="burger" aria-label="Меню"><span></span><span></span><span></span></button>
+    </div>
+  </header>
+
+  <section class="hero">
+    <div class="hero__overlay"></div>
+    <div class="container hero__content">
+      <p class="hero__tag">Барбершоп с 2019 года</p>
+      <h1>Стрижка, которая<br><span>говорит за тебя</span></h1>
+      <p class="hero__text">Классические и современные мужские стрижки, королевское бритьё и уход за бородой от мастеров с опытом от 5 лет.</p>
+      <div class="hero__actions">
+        <a href="#booking" class="btn">Записаться онлайн</a>
+        <a href="#services" class="btn btn--ghost">Цены</a>
+      </div>
+      <div class="hero__stats">
+        <div><b data-count="12000">0</b><span>довольных клиентов</span></div>
+        <div><b data-count="8">0</b><span>мастеров</span></div>
+        <div><b data-count="4.9" data-decimal="1">0</b><span>рейтинг на картах</span></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="services">
+    <div class="container">
+      <h2 class="section__title">Услуги и цены</h2>
+      <div class="services">
+        <article class="service reveal"><div class="service__icon">✂</div><h3>Мужская стрижка</h3><p>Консультация, мытьё головы, стрижка и укладка.</p><b>1 500 ₽</b></article>
+        <article class="service reveal"><div class="service__icon">🪒</div><h3>Королевское бритьё</h3><p>Горячее полотенце, опасная бритва, уходовая косметика.</p><b>1 200 ₽</b></article>
+        <article class="service reveal"><div class="service__icon">🧔</div><h3>Моделирование бороды</h3><p>Форма, контур, окантовка и масло для бороды.</p><b>900 ₽</b></article>
+        <article class="service reveal"><div class="service__icon">👨‍👦</div><h3>Отец + сын</h3><p>Две стрижки со скидкой. Для детей до 12 лет.</p><b>2 400 ₽</b></article>
+        <article class="service reveal"><div class="service__icon">⚡</div><h3>Стрижка машинкой</h3><p>Одна насадка, быстро и аккуратно.</p><b>800 ₽</b></article>
+        <article class="service reveal service--accent"><div class="service__icon">👑</div><h3>Комплекс «Босс»</h3><p>Стрижка, борода, бритьё и камуфляж седины.</p><b>3 200 ₽</b></article>
+      </div>
+    </div>
+  </section>
+
+  <section class="section section--dark" id="masters">
+    <div class="container">
+      <h2 class="section__title">Наши мастера</h2>
+      <div class="masters">
+        <div class="master reveal"><div class="master__photo" style="--c1:#c9a14a;--c2:#3a2d14">АК</div><h3>Артём Ковалёв</h3><p>Топ-барбер · 9 лет опыта</p></div>
+        <div class="master reveal"><div class="master__photo" style="--c1:#8a6d3b;--c2:#1f1a12">ДС</div><h3>Дмитрий Соколов</h3><p>Барбер · фейды и кроп</p></div>
+        <div class="master reveal"><div class="master__photo" style="--c1:#b8860b;--c2:#2b2210">ИМ</div><h3>Илья Морозов</h3><p>Мастер бороды · бритьё</p></div>
+        <div class="master reveal"><div class="master__photo" style="--c1:#d4af37;--c2:#33290f">РН</div><h3>Руслан Назаров</h3><p>Барбер · классика</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="gallery">
+    <div class="container">
+      <h2 class="section__title">Наши работы</h2>
+      <div class="gallery">
+        <div class="gallery__item g1"><span>Скин-фейд</span></div>
+        <div class="gallery__item g2"><span>Кроп</span></div>
+        <div class="gallery__item g3"><span>Помпадур</span></div>
+        <div class="gallery__item g4"><span>Борода «Гарибальди»</span></div>
+        <div class="gallery__item g5"><span>Андеркат</span></div>
+        <div class="gallery__item g6"><span>Классика</span></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section section--dark" id="reviews">
+    <div class="container">
+      <h2 class="section__title">Отзывы</h2>
+      <div class="slider" id="slider">
+        <div class="slide active"><p>«Лучший барбершоп в городе. Артём за 40 минут сделал из меня другого человека. Хожу уже второй год».</p><b>Максим, ★★★★★</b></div>
+        <div class="slide"><p>«Королевское бритьё — это отдельный вид удовольствия. Атмосфера, кофе, музыка — всё на высоте».</p><b>Андрей, ★★★★★</b></div>
+        <div class="slide"><p>«Привёл сына, теперь ходим вместе. Удобная онлайн-запись, никогда не ждём».</p><b>Сергей, ★★★★★</b></div>
+        <div class="slider__dots" id="dots"></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="booking">
+    <div class="container booking">
+      <div class="booking__info">
+        <h2 class="section__title section__title--left">Онлайн-запись</h2>
+        <p>Оставьте заявку, и администратор перезвонит в течение 10 минут, чтобы подтвердить время.</p>
+        <ul class="booking__list">
+          <li>Первая стрижка со скидкой 20%</li>
+          <li>Кофе, чай или виски в подарок</li>
+          <li>Бесплатная коррекция в течение 7 дней</li>
+        </ul>
+      </div>
+      <form class="form" id="form" novalidate>
+        <label>Имя<input type="text" name="name" placeholder="Иван" required></label>
+        <label>Телефон<input type="tel" name="phone" placeholder="+7 (___) ___-__-__" required></label>
+        <label>Услуга
+          <select name="service">
+            <option>Мужская стрижка</option><option>Королевское бритьё</option><option>Моделирование бороды</option><option>Комплекс «Босс»</option>
+          </select>
+        </label>
+        <label>Дата<input type="date" name="date" required></label>
+        <button type="submit" class="btn btn--full">Записаться</button>
+        <p class="form__note">Нажимая кнопку, вы соглашаетесь с политикой конфиденциальности</p>
+      </form>
+    </div>
+  </section>
+
+  <footer class="footer" id="contacts">
+    <div class="container footer__inner">
+      <div><a href="#" class="logo">BLADE<span>.</span></a><p>Барбершоп для тех, кто ценит стиль.</p></div>
+      <div><h4>Адрес</h4><p>г. Москва, ул. Тверская, 15</p><p>Ежедневно 10:00–22:00</p></div>
+      <div><h4>Контакты</h4><p><a href="tel:+74950000000">+7 (495) 000-00-00</a></p><p>Telegram: @blade_barber</p></div>
+    </div>
+    <p class="footer__copy">© 2026 BLADE Barbershop. Демо-проект для портфолио.</p>
+  </footer>
+
+  <div class="toast" id="toast"></div>
+  <script src="script.js"></script>
+</body>
+</html>
