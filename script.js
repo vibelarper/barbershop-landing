@@ -18,6 +18,10 @@ document.querySelectorAll('.reveal').forEach(el => io.observe(el));
 document.querySelectorAll('[data-count]').forEach(el => {
   const target = parseFloat(el.dataset.count);
   const dec = +(el.dataset.decimal || 0);
+  if (location.search.includes('static') || matchMedia('(prefers-reduced-motion: reduce)').matches) {
+    el.textContent = dec ? target.toFixed(dec) : target.toLocaleString('ru-RU') + (target > 1000 ? '+' : '');
+    return;
+  }
   let start = null;
   const step = ts => {
     if (!start) start = ts;
